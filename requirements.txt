@@ -1,0 +1,6 @@
+Flask==3.0.0
+lxml
+pydantic
+sqlalchemy
+python-dotenv
+pyodbc
